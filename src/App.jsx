@@ -104,7 +104,7 @@ export default function App() {
                 whileHover={{ scale: 1.025, rotateX: 1.5, rotateY: -1.5 }}
               >
                 <img
-                  src="/taskora-hero.webp"
+                src={`${import.meta.env.BASE_URL}taskora-hero.webp`}
                   alt="Elegant gold clock, open checklist planner and pen on a dark desk"
                   fetchPriority="high"
                 />
